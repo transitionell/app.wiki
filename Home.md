@@ -11,4 +11,4 @@ Please be sure to ask questions and make suggestions anywhere in this wiki. This
 
 
 ## Contributors
-* [Randy Champagne](@champagne-randy)
+* [Randy Champagne](https://github.com/champagne-randy)
