@@ -14,6 +14,10 @@ Put simply, Rx is promises on steroids. Although the learning curve is a bit ste
 * once you review the 2 resources above and are ready for a deep dive, read [this technical overview](https://github.com/Reactive-Extensions/RxJS) which also includes links to further documentation
 
 
-## Conclusion
+## In conclusion
 
 I hope you are as excited as I am to use RxJS to level up you development skills. With this in your tool belt you will write lean mean and clean code.
+
+
+## Contributors
+* [Randy Champagne](https://github.com/champagne-randy)
