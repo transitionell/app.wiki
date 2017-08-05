@@ -19,5 +19,12 @@ Put simply, Rx is promises on steroids. Although the learning curve is a bit ste
 I hope you are as excited as I am to use RxJS to level up you development skills. With this in your tool belt you will write lean mean and clean code.
 
 
-## Contributors
+
+## Contributing
+
+Please be sure to ask questions and make suggestions anywhere in this wiki. This is a living document and it needs your input To make it as effective as possible. 
+
+
+### Contributors
+
 * [Randy Champagne](https://github.com/champagne-randy)
